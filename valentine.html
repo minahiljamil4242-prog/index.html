@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Forever Valentine ❤️</title>
+
+<style>
+/* 💖 VALENTINE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;500&display=swap');
+
+/* 🌹 VALENTINE BACKGROUND */
+body{
+  margin:0;
+  min-height:100vh;
+  background:
+    radial-gradient(circle at top, rgba(255,105,135,0.35), transparent 55%),
+    radial-gradient(circle at bottom, rgba(180,20,60,0.35), transparent 60%),
+    linear-gradient(135deg, #1a0006, #3b0012, #120006);
+  font-family:'Segoe UI',sans-serif;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:18px;
+  color:#fff;
+  overflow-x:hidden;
+}
+
+/* 💌 LOVE LETTER CARD */
+.lockScreen,.card{
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.04), rgba(0,0,0,0.25)),
+    rgba(20,5,10,0.96);
+  width:100%;
+  max-width:920px;
+  padding:32px;
+  border-radius:26px;
+  box-shadow:
+    0 30px 80px rgba(255,40,90,0.45),
+    inset 0 0 40px rgba(255,180,200,0.08);
+  text-align:center;
+  animation:fadeIn 1.6s ease;
+  position:relative;
+}
+
+.card{display:none;}
+
+@keyframes fadeIn{
+  from{opacity:0;transform:translateY(40px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* 💍 VALENTINE HEADING */
+h1{
+  font-family:'Great Vibes', cursive;
+  font-size:46px;
+  color:#ffb3c7;
+  letter-spacing:2px;
+  animation:heartbeat 1.6s infinite;
+}
+
+@keyframes heartbeat{
+  50%{transform:scale(1.1)}
+}
+
+h2{
+  color:#ff8fab;
+  font-style:italic;
+  margin-bottom:12px;
+}
+
+/* ✍️ LOVE LETTER TEXT */
+#wish{
+  font-family:'Quicksand', sans-serif;
+  font-size:17px;
+  line-height:1.95;
+  text-align:left;
+  white-space:pre-line;
+  margin-top:26px;
+  min-height:420px;
+  color:#ffe6ec;
+}
+
+/* ✨ CURSOR */
+.cursor{
+  display:inline-block;
+  width:10px;
+  color:#ff8fab;
+  animation:blink 1s infinite;
+}
+
+@keyframes blink{
+  0%,100%{opacity:1}
+  50%{opacity:0}
+}
+
+/* ❤️ FINAL LOVE */
+#love{
+  margin-top:36px;
+  font-size:40px;
+  font-weight:bold;
+  color:#ffb3c7;
+  opacity:0;
+  animation:loveGlow 1.8s infinite alternate;
+}
+
+@keyframes loveGlow{
+  from{transform:scale(1);text-shadow:0 0 10px #ff8fab}
+  to{transform:scale(1.15);text-shadow:0 0 45px #ffb3c7}
+}
+
+/* 🔐 INPUT */
+input{
+  padding:12px;
+  width:80%;
+  border-radius:14px;
+  border:none;
+  outline:none;
+  background:#1a0008;
+  color:#ffb3c7;
+  font-size:15px;
+}
+
+/* 💘 BUTTON */
+button{
+  margin-top:24px;
+  padding:14px 32px;
+  border-radius:40px;
+  border:none;
+  background:linear-gradient(135deg,#ff5d8f,#ff8fab);
+  color:#30000f;
+  cursor:pointer;
+  font-size:15px;
+  font-weight:bold;
+  transition:.35s;
+}
+
+button:hover{
+  transform:scale(1.12);
+  box-shadow:0 0 25px rgba(255,120,160,.7);
+}
+
+/* 💖 FLOATING HEARTS */
+.heart{
+  position:absolute;
+  font-size:26px;
+  animation:float 14s linear infinite;
+  color:#ff8fab;
+  pointer-events:none;
+}
+
+@keyframes float{
+  from{bottom:-50px;opacity:1}
+  to{bottom:140%;opacity:0}
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🔐 LOCK -->
+<div class="lockScreen" id="lockScreen">
+  <h1>Private Valentine</h1>
+  <p>Hint: the day our hearts chose each other 💖</p>
+  <input type="password" id="password" placeholder="DDMMYYYY">
+  <br>
+  <button onclick="unlock()">Unlock My Heart 💘</button>
+</div>
+
+<!-- 💌 VALENTINE CARD -->
+<div class="card" id="card">
+  <h1>Happy Valentine’s to the LOML 💖</h1>
+  <h2>My Baby • My Valentine</h2>
+
+  <div id="wish"></div><span class="cursor">|</span>
+
+  <div id="love">I LOVE YOU 💖</div>
+
+  <button onclick="sendLove()">Send Love 💞</button>
+</div>
+
+<script>
+const correctPassword = "21042024";
+
+const text = `
+Happy Valentine’s to the love of my life.
+
+Today is a very special day for me, because it gives me a chance to express my feelings and tell you how important you truly are in my life and how deeply you have changed it. Loving you and choosing you was the best decision I have ever made, and it is something I will never regret.
+We have been loving each other since 2024, and now it’s 2026. I still don’t understand how time passed so fast and how, in such a short time, we created so many beautiful memories together. Every moment with you feels precious.
+I love everything about you — the way you care for me, the way you make me happy, the way you give me time, and the way you make me feel comfortable even when I feel uncomfortable. You always stand by me whenever I need you.
+You listen to my silly talks, motivate me, and remind me that I am never alone. Every moment I have spent with you means the world to me — your hand in mine, your fingers in my hair, the kiss on my cheek, and the nights we stay awake talking even when we don’t have anything to talk about.
+When I am sad, you always try your best to make me happy. You act silly just to see a smile on my face. Whenever I say “I’m fine,” you know I’m not, and when I say “go to sleep,” you call me instead just to make sure I’m okay.
+Every little effort of yours means more to me than you will ever know. What matters most to me is your loyalty, your time, and the memories we continue to build together. Gifts don’t matter to me at all.
+You chose me when I was at my lowest point and proved to me that not everyone is the same. I was once afraid to open my heart, but now I know you are a good human being with a beautiful heart.
+Thank you for coming into my life, for loving me, and for making my world a better place.
+I love you — today, tomorrow, and always 💖
+And today, I want to say even more. I love the way you protect me, the way you stand up for me, and the way you make me feel safe in your presence. When I am with you, I feel like nothing in this world can harm me. The way you come for me, check on me, and make sure I am okay makes my heart feel secure. You make my every day special — not because you do something big, but because even your smallest gestures are filled with love. A simple text from you, a random call, a “did you eat?” or “are you okay?” means everything to me.
+I know sometimes I am rude. Sometimes I don’t understand you. Sometimes I fight a lot or overthink things. But behind all of that, there is only one simple truth — I just need your time. Your time really matters to me. When you give me your time, I feel valued. I feel loved. I feel chosen. Sometimes when I am sad, I don’t even need solutions. I just want you to comfort me and be by my side. Your presence alone is enough to calm my heart.
+I love the way you love me. The way you are patient with me. The way you try to understand my moods and emotions. The way you stay even when things are not easy. We have gone through so much together — misunderstandings, distance, hard days, emotional nights — but we have always stuck to each other in every hardship. That is what makes our love strong. That is what makes it real.
+Thank you so much for everything. Thank you for choosing me again and again. Thank you for putting effort. Thank you for preparing surprises for me and letting me prepare surprises for you. Making you happy makes me happy. Seeing you smile because of something I did gives me a different kind of joy that I cannot even explain.
+You are not just my love. You are my comfort person. My safe place. My home. The one I want to share my good news with first and the one I run to when everything feels overwhelming. I admire your strength, your mindset, your dedication, and the way you handle things. You inspire me to become a better version of myself.
+Meri jaan, I really love youuu. More than words can explain. More than paragraphs can describe. Just please don’t ever leave me alone in any situation. Stay with me through everything — the good days and the bad ones, the calm moments and the chaotic ones. I promise I will always be there for you whenever you need me. I will stand beside you, support you, pray for you, and love you with all my heart.
+No matter what happens in life, no matter how much we grow, change, or move forward, I want us to keep choosing each other. I want us to keep communicating, understanding, and forgiving. I want us to build a future filled with respect, laughter, loyalty, and endless love.
+You are my favorite person, my biggest blessing, and the most beautiful chapter of my life. And on this Valentine’s Day, I just want to remind you once again —
+I choose you.
+I respect you.
+I appreciate you.
+I trust you.
+And I love you — endlessly, deeply, forever. 💖
+`;
+
+let i = 0;
+
+function typeText(){
+  if(i < text.length){
+    document.getElementById("wish").innerHTML += text.charAt(i);
+    i++;
+    setTimeout(typeText, 26);
+  } else {
+    document.getElementById("love").style.opacity = 1;
+  }
+}
+
+function unlock(){
+  if(document.getElementById("password").value === correctPassword){
+    document.getElementById("lockScreen").style.display = "none";
+    document.getElementById("card").style.display = "block";
+    typeText();
+  } else {
+    alert("Try our special date 💖");
+  }
+}
+
+function sendLove(){
+  for(let j = 0; j < 36; j++){
+    setTimeout(createHeart, j * 160);
+  }
+}
+
+function createHeart(){
+  const h = document.createElement("div");
+  h.className = "heart";
+  h.innerText = "💖";
+  h.style.left = Math.random() * 100 + "vw";
+  document.body.appendChild(h);
+  setTimeout(() => h.remove(), 16000);
+}
+</script>
+
+</body>
+</html>
